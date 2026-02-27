@@ -1,16 +1,16 @@
-# 🔢 MNIST Digit Recognition
+#  MNIST Digit Recognition
 
 A machine learning pipeline that preprocesses handwritten digit images and trains multiple classification models to recognize digits from **0 to 9** with up to **98.33% accuracy**.
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This project tackles the classic computer vision problem of handwritten digit classification. Using a structured ML pipeline, it compares three different algorithms — Random Forest, Support Vector Machine, and a Multilayer Perceptron Neural Network — to identify the best-performing model and provide a full evaluation with visualizations.
 
 ---
 
-## 🗂️ Project Structure
+##  Project Structure
 
 ```
 mnist-digit-recognition/
@@ -22,7 +22,7 @@ mnist-digit-recognition/
 
 ---
 
-## ⚙️ Pipeline Steps
+##  Pipeline Steps
 
 ### 1. Data Loading
 - Uses the **sklearn digits dataset** — 1,797 samples of 8×8 grayscale handwritten digit images
@@ -59,13 +59,13 @@ A comprehensive dashboard is generated including:
 
 ---
 
-## 📊 Results
+##  Results
 
 | Model | Accuracy |
 |---|---|
 | Random Forest | 96.39% |
 | MLP Neural Network | 96.39% |
-| **SVM (RBF Kernel)** ✅ | **98.33%** |
+| **SVM (RBF Kernel)**  | **98.33%** |
 
 The **SVM with RBF kernel** achieved the best performance — only **6 misclassifications out of 360** test samples. Digits 0, 2, 3, and 5 reached **100% accuracy**, with digits 8 and 9 being the most challenging due to their visual similarity.
 
@@ -80,7 +80,7 @@ The **SVM with RBF kernel** achieved the best performance — only **6 misclassi
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -125,7 +125,7 @@ The script will train all three models, print evaluation results to the console,
 
 ---
 
-## 🔭 Future Improvements
+##  Future Improvements
 
 - Upgrade to the **full MNIST dataset** (70,000 samples at 28×28 resolution) via `tensorflow.keras.datasets` or `torchvision`
 - Implement a **Convolutional Neural Network (CNN)** for higher accuracy (99%+)
@@ -135,12 +135,13 @@ The script will train all three models, print evaluation results to the console,
 
 ---
 
-## 📄 License
+##  License
 
 This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-## 🙋 Author
+##  Author
 
-Built as part of a machine learning practice project exploring image classification fundamentals.
+Built as part of a machine learning Internhip project at ARCH TECHNOLOGIES
+.
